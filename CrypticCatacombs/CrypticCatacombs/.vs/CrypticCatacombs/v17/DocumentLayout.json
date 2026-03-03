@@ -1,0 +1,367 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\engine\\datatypes\\squaregrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\engine\\datatypes\\squaregrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\engine\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\engine\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\gameglobals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\gameglobals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\players\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\players\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\units\\mob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\units\\mob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\shop\\manapotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\shop\\manapotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\shop\\teleportskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\shop\\teleportskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\shop\\healthpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\shop\\healthpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\attackableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\attackableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\players\\aiplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\players\\aiplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\units\\classes\\wizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\units\\classes\\wizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\gameplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\engine\\output\\menus\\menu2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\engine\\output\\menus\\menu2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\spawnpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\spawnpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\engine\\output\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\engine\\output\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\engine\\output\\menus\\charactermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\engine\\output\\menus\\charactermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|c:\\users\\tristan lambert\\desktop\\crypticcatacombs\\crypticcatacombs\\source\\gameplay\\dungeon\\shop\\shopheart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADFB383B-4A76-4A23-AE5F-16C59D4A912F}|CrypticCatacombs\\CrypticCatacombs.csproj|solutionrelative:crypticcatacombs\\source\\gameplay\\dungeon\\shop\\shopheart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GamePlay.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\GamePlay.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\GamePlay.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\GamePlay.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\GamePlay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T20:07:44.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Wizard.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Classes\\Wizard.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Classes\\Wizard.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Classes\\Wizard.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Classes\\Wizard.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAcwCIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T19:28:06.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Player.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Player.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Player.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Player.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAqwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T17:47:59.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Unit.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Unit.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Unit.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T02:00:56.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dungeon.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Dungeon.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Dungeon.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Dungeon.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Dungeon.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAnwNQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T00:30:59.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Menu2d.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\Menus\\Menu2d.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\Engine\\Output\\Menus\\Menu2d.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\Menus\\Menu2d.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\Engine\\Output\\Menus\\Menu2d.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T01:59:31.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AIPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\AIPlayer.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\AIPlayer.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\AIPlayer.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\AIPlayer.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAgwBUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T02:03:21.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SpawnPoint.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\SpawnPoint.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\SpawnPoint.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\SpawnPoint.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\SpawnPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T09:49:03.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AttackableObject.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\AttackableObject.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\AttackableObject.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\AttackableObject.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\AttackableObject.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T03:32:04.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HealthPotion.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\HealthPotion.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\HealthPotion.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\HealthPotion.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\HealthPotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:34:35.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UI.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\UI.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\Engine\\Output\\UI.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\UI.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\Engine\\Output\\UI.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:41:47.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CharacterMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\Menus\\CharacterMenu.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\Engine\\Output\\Menus\\CharacterMenu.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Output\\Menus\\CharacterMenu.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\Engine\\Output\\Menus\\CharacterMenu.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T04:19:37.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ShopHeart.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ShopHeart.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ShopHeart.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ShopHeart.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ShopHeart.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:21:52.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeleportSkill.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\TeleportSkill.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\TeleportSkill.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\TeleportSkill.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\TeleportSkill.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:34:00.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManaPotion.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ManaPotion.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ManaPotion.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ManaPotion.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Shop\\ManaPotion.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowCIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T04:34:16.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mob.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Mob.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Mob.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Mob.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Units\\Mob.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwC8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T03:32:46.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\User.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\User.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\User.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\Dungeon\\Players\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T19:34:36.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameGlobals.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\GameGlobals.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\GamePlay\\GameGlobals.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\GamePlay\\GameGlobals.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\GamePlay\\GameGlobals.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T02:22:56.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Globals.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Globals.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\Engine\\Globals.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\Globals.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\Engine\\Globals.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:41:04.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SquareGrid.cs",
+              "DocumentMoniker": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\DataTypes\\SquareGrid.cs",
+              "RelativeDocumentMoniker": "CrypticCatacombs\\Source\\Engine\\DataTypes\\SquareGrid.cs",
+              "ToolTip": "C:\\Users\\Tristan Lambert\\Desktop\\CrypticCatacombs\\CrypticCatacombs\\Source\\Engine\\DataTypes\\SquareGrid.cs",
+              "RelativeToolTip": "CrypticCatacombs\\Source\\Engine\\DataTypes\\SquareGrid.cs",
+              "ViewState": "AgIAACQCAAAAAAAAAAAYwOcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T23:35:29.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
